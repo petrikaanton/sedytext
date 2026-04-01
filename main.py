@@ -14,5 +14,3 @@ for y in range(pic.size[1]):
             pixel[x,y] = (int(color,16), int(color,16), int(color,16))
 pic.show()
 
-
-
